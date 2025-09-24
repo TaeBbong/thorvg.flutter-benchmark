@@ -1,0 +1,24 @@
+
+# FVM Version Cache
+.fvm/
+
+build/
+.dart_tool/
+
+.idea/
+.vscode/
+*.iml
+
+.flutter-plugins
+.flutter-plugins-dependencies
+.fvm/flutter_sdk
+.packages
+.pub-cache/
+.pub/
+coverage/
+
+ios/.symlinks/
+ios/Flutter/.last_build_id
+android/.gradle/
+android/local.properties
+android/build/
